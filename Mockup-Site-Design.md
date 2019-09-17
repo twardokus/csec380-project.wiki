@@ -7,7 +7,7 @@ Says "Hello World" per instructions. <br>
 
 ## Login page: ./login.php
 Simple form accepting two user inputs, one for username, one for password. <br>
-Form posts to ./proc/loginvalidate.php <br>
+Form posts to ./loginvalidate.php <br>
 If logging in is successful, redirect to video page. If not, display message, and redirect to index.<br>
 ![Mobile Login Page Image](https://people.rit.edu/ara1494/assets/img/loginmobile.png) 
 <br>
