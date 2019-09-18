@@ -4,6 +4,7 @@ Header includes links to video (restricted) page, login page. <br>
 
 ## Home page: ./index.php
 Says "Hello World" per instructions. <br>
+![Mobile Login Page Image](https://people.rit.edu/ara1494/assets/img/index.png) 
 
 ## Login page: ./login.php
 Simple form accepting two user inputs, one for username, one for password. <br>
